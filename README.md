@@ -12,7 +12,6 @@
 
 ## Muse 工具
 
-- **[muse-go-gw](https://github.com/ruiruizl/muse-go-gw)**　Muse Go 网关与部署配置
 - **[muse-usage-widget](https://github.com/ruiruizl/muse-usage-widget)**　Muse 用量小组件的 JSON 数据源
 
 ## 规则源文件
